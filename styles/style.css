@@ -24,7 +24,7 @@
 
 .header__logo {
   display: block;
-  width: 148px;
+  width: 136px;
 }
 
 .header__logo-image,
@@ -96,8 +96,8 @@
   text-align: right;
 }
 
-.letter-spacing-extended {
-  letter-spacing: 0.6em;
+.no-letter-spacing {
+  letter-spacing: 0;
 }
 
 .cover__description {
@@ -209,7 +209,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 180px 24px 0;
+  margin: 150px 24px 0;
 }
 
 .about__logo {
@@ -239,6 +239,7 @@
   display: flex;
   flex-direction: column;
   gap: 24px;
+  max-width: 660px;
   font-size: 20px;
   line-height: 1.2;
 }
